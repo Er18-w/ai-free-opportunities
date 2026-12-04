@@ -15,8 +15,8 @@
       "baselineCheckedAt": "2026-10-09",
       "adapterStatus": "implemented_generic",
       "regionEvidence": "未实测",
-      "lastAttemptAt": "2026-12-02T22:45:25.781Z",
-      "lastSuccessAt": "2026-12-02T22:45:25.781Z",
+      "lastAttemptAt": "2026-12-04T02:00:28.634Z",
+      "lastSuccessAt": "2026-12-04T02:00:28.634Z",
       "health": "ok",
       "lastError": null
     },
@@ -49,8 +49,8 @@
       "baselineCheckedAt": "2026-10-09",
       "adapterStatus": "implemented_generic",
       "regionEvidence": "未实测",
-      "lastAttemptAt": "2026-12-02T22:45:25.781Z",
-      "lastSuccessAt": "2026-12-02T22:45:25.781Z",
+      "lastAttemptAt": "2026-12-04T02:00:28.634Z",
+      "lastSuccessAt": "2026-12-04T02:00:28.634Z",
       "health": "ok",
       "lastError": null,
       "machineUrl": "https://opencode.ai/zen/v1/models"
