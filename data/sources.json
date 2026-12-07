@@ -15,8 +15,8 @@
       "baselineCheckedAt": "2026-10-09",
       "adapterStatus": "implemented_generic",
       "regionEvidence": "未实测",
-      "lastAttemptAt": "2026-12-05T09:07:25.083Z",
-      "lastSuccessAt": "2026-12-05T09:07:25.083Z",
+      "lastAttemptAt": "2026-12-07T09:51:49.403Z",
+      "lastSuccessAt": "2026-12-07T09:51:49.403Z",
       "health": "ok",
       "lastError": null
     },
@@ -49,8 +49,8 @@
       "baselineCheckedAt": "2026-10-09",
       "adapterStatus": "implemented_generic",
       "regionEvidence": "未实测",
-      "lastAttemptAt": "2026-12-05T09:07:25.083Z",
-      "lastSuccessAt": "2026-12-05T09:07:25.083Z",
+      "lastAttemptAt": "2026-12-07T09:51:49.403Z",
+      "lastSuccessAt": "2026-12-07T09:51:49.403Z",
       "health": "ok",
       "lastError": null,
       "machineUrl": "https://opencode.ai/zen/v1/models"
@@ -459,8 +459,8 @@
       "baselineCheckedAt": "2026-10-09",
       "adapterStatus": "implemented_generic",
       "regionEvidence": "未实测",
-      "lastAttemptAt": "2026-11-10T08:26:35.794Z",
-      "lastSuccessAt": "2026-11-10T08:26:35.794Z",
+      "lastAttemptAt": "2026-12-07T09:51:49.403Z",
+      "lastSuccessAt": "2026-12-07T09:51:49.403Z",
       "health": "ok",
       "lastError": null
     },
@@ -476,8 +476,8 @@
       "baselineCheckedAt": "2026-10-09",
       "adapterStatus": "implemented_generic",
       "regionEvidence": "未实测",
-      "lastAttemptAt": "2026-11-10T08:26:35.794Z",
-      "lastSuccessAt": "2026-11-10T08:26:35.794Z",
+      "lastAttemptAt": "2026-12-07T09:51:49.403Z",
+      "lastSuccessAt": "2026-12-07T09:51:49.403Z",
       "health": "ok",
       "lastError": null
     },
@@ -493,8 +493,8 @@
       "baselineCheckedAt": "2026-10-09",
       "adapterStatus": "implemented_generic",
       "regionEvidence": "未实测",
-      "lastAttemptAt": "2026-11-10T08:26:35.794Z",
-      "lastSuccessAt": "2026-11-10T08:26:35.794Z",
+      "lastAttemptAt": "2026-12-07T09:51:49.403Z",
+      "lastSuccessAt": "2026-12-07T09:51:49.403Z",
       "health": "ok",
       "lastError": null
     },
@@ -510,8 +510,8 @@
       "baselineCheckedAt": "2026-10-09",
       "adapterStatus": "implemented_generic",
       "regionEvidence": "未实测",
-      "lastAttemptAt": "2026-11-10T08:26:35.794Z",
-      "lastSuccessAt": "2026-11-10T08:26:35.794Z",
+      "lastAttemptAt": "2026-12-07T09:51:49.403Z",
+      "lastSuccessAt": "2026-12-07T09:51:49.403Z",
       "health": "ok",
       "lastError": null
     },
@@ -527,8 +527,8 @@
       "baselineCheckedAt": "2026-10-09",
       "adapterStatus": "implemented_generic",
       "regionEvidence": "未实测",
-      "lastAttemptAt": "2026-11-10T08:26:35.794Z",
-      "lastSuccessAt": "2026-11-10T08:26:35.794Z",
+      "lastAttemptAt": "2026-12-07T09:51:49.403Z",
+      "lastSuccessAt": "2026-12-07T09:51:49.403Z",
       "health": "ok",
       "lastError": null
     }
